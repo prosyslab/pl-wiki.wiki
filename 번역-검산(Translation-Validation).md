@@ -36,5 +36,3 @@
 [1] "Translation Validation", A. Pneuli, M. Siegel, E. Singerman, TACAS 1998
 
 [2] "Alive2: Bounded Translation Validation for LLVM", Nuno P.Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr, PLDI 2021
-
-#translation-validation

@@ -87,14 +87,14 @@ Beacon은 우선 프로그램 분석을 통해 각 프로그램 지점에서 목
 
 ## 각주
 
-<a name="fuzzing_begin">1</a> : https://www.cs.wisc.edu/2021/01/14/the-trials-and-tribulations-of-academic-publishing-and-fuzz-testing/
+[<a name="fuzzing_begin">1</a>] https://www.cs.wisc.edu/2021/01/14/the-trials-and-tribulations-of-academic-publishing-and-fuzz-testing/
 
-<a name="AFL">2</a> : https://afl-1.readthedocs.io/en/latest/index.html
+[<a name="AFL">2</a>] https://afl-1.readthedocs.io/en/latest/index.html
 
-<a name="Angora">3</a> : "Angora: Efficient Fuzzing by Principled Search", Chen and Chen, S&P 2018
+[<a name="Angora">3</a>] "Angora: Efficient Fuzzing by Principled Search", Chen and Chen, S&P 2018
 
-<a name="KATCH">4</a> : "KATCH: High-Coverage Testing of Software Patches", Marinescu and Cadar, FSE 2013
+[<a name="KATCH">4</a>] "KATCH: High-Coverage Testing of Software Patches", Marinescu and Cadar, FSE 2013
 
-<a name="AFLGo">5</a> : "Directed Greybox Fuzzing", Bohme et al., CCS 2017
+[<a name="AFLGo">5</a>] "Directed Greybox Fuzzing", Bohme et al., CCS 2017
 
-<a name="Beacon">6</a> : "BEACON : Directed Grey-Box Fuzzing with Provable Path Pruning", Huang et al., S&P 2022
+[<a name="Beacon">6</a>] "BEACON : Directed Grey-Box Fuzzing with Provable Path Pruning", Huang et al., S&P 2022

@@ -1,5 +1,5 @@
 ## 개요
-번역 검산은 컴파일러 등의 번역기가 소스 코드를 대상 코드로 잘 번역했는지 검사하는 기술이다. 1994년 프누엘리가 발표한 "Translation Validation"<a href="https://link.springer.com/content/pdf/10.1007/BFb0054170.pdf"><sup>1</sup></a>에서 처음 제시되었다. 
+번역 검산은 컴파일러 등의 번역기가 소스 코드를 대상 코드로 잘 번역했는지 검사하는 기술이다. 1994년 프누엘리가 발표한 "Translation Validation"<sup>[1](#tv)</sup>에서 처음 제시되었다. 
 
 ## 컴파일 = 번역
 번역이란, 원본의 의미를 유지하면서 다른 언어로 형식을 변환해 주는 것이다. 여기서 가장 중요한 것은 의미를 유지한다는 것이다. 예를 들어, "화장실이 어디있나요?"를 번역한 결과물이 "Where is the restaurant?"라면 이는 안 하느니만 못한 번역이 될 것이다.
@@ -30,9 +30,9 @@
 3. 증명기: 원문과 번역문을 논리식으로 변환한 결과에 대해, 2의 증명식이 만족됨을 보일 수 있는 증명 도구
 
 ## 번역 검산기의 예
-1. Alive2<a href="https://web.ist.utl.pt/nuno.lopes/pubs/alive2-pldi21.pdf"><sup>2</sup></a>: LLVM 최적화기를 대상으로 하는 번역 검산기. 원본 언어와 대상 언어 모두 LLVM의 중간 언어이다. LLVM 중간 언어를 일차 논리식으로 변환해주는 변환기, 충족 가능성 문제 (SMT, Satisfiability Modulo Theorem)를 해결해주는 Z3를 증명기로 하여 구성되었다.
+1. Alive2<sup>[2](#alive2)</sup>: LLVM 최적화기를 대상으로 하는 번역 검산기. 원본 언어와 대상 언어 모두 LLVM의 중간 언어이다. LLVM 중간 언어를 일차 논리식으로 변환해주는 변환기, 충족 가능성 문제 (SMT, Satisfiability Modulo Theorem)를 해결해주는 Z3를 증명기로 하여 구성되었다.
 
 ## 참고 문서
-[1] "Translation Validation", A. Pneuli, M. Siegel, E. Singerman, TACAS 1998
+<a name="tv">1</a> ["Translation Validation", A. Pneuli, M. Siegel, E. Singerman, TACAS 1998](https://link.springer.com/content/pdf/10.1007/BFb0054170.pdf)
 
-[2] "Alive2: Bounded Translation Validation for LLVM", Nuno P.Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr, PLDI 2021
+<a name="alive2">2</a> ["Alive2: Bounded Translation Validation for LLVM", Nuno P.Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, John Regehr, PLDI 2021](https://web.ist.utl.pt/nuno.lopes/pubs/alive2-pldi21.pdf)

@@ -1,12 +1,13 @@
 ## 소개
 PL 분야의 전문 지식을 알기 쉽게 그림으로 나타낸 작품을 전시하는 미술관입니다.
 
-KAIST의 프로그램 논증과 프로그램 분석 수강생들은 2022년부터 인공지능 (DALL-E)을 이용하여
-수업시간에 배운 개념을 그림으로 표현하고 있습니다. 복잡한 개념을 수학 기호 하나 쓰지 않고 어떻게 아름다운 그림으로 표현했을까요? 
+KAIST의 프로그램 논증과 프로그램 분석 수강생들은 2022년부터 인공지능을 이용하여
+수업시간에 배운 개념을 그림이나 음악으로 표현하고 있습니다. 복잡한 개념을 수학 기호 하나 쓰지 않고 어떻게 아름다운 예술로 표현했을까요? 
 아래 링크에서 감상하실 수 있습니다.
 
-- [KAIST 프로그램 논증 미술관](https://github.com/prosyslab-classroom/cs492-program-reasoning/blob/main/hof.md#art-competition)
-- [KAIST 프로그램 분석 미술관](https://github.com/prosyslab-classroom/cs524-program-analysis/blob/main/hof.md#art-competition)
+- [KAIST 정보보호 개론 예술관](https://github.com/prosyslab-classroom/cs348-information-security/blob/main/hof.md#art-competition)
+- [KAIST 프로그램 논증 예술관](https://github.com/prosyslab-classroom/cs492-program-reasoning/blob/main/hof.md#art-competition)
+- [KAIST 프로그램 분석 예술관](https://github.com/prosyslab-classroom/cs524-program-analysis/blob/main/hof.md#art-competition)
 
 각 년도별 수상작들은 아래에서 볼 수 있습니다. 학생들이 제출한 설명을 강의 담당 교수가 풀어 쓴 해설도 덧붙였습니다. 그림을 클릭하면 해당 학생이 제출한 원본을 볼 수 있습니다.
 

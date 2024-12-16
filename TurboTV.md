@@ -2,7 +2,7 @@
 
 
 ## 1. 배경
-[번역 검산](https://github.com/prosyslab/pl-wiki/wiki/%EB%B2%88%EC%97%AD-%EA%B2%80%EC%82%B0-(Translation-Validation)) 문서를 먼저 참고하면 본 문서의 내용을 이해하는 데 많은 도움이 될 것이다.
+[번역 검산](https://github.com/prosyslab/pl-wiki/wiki/번역-검산(Translation-Validation)) 문서를 먼저 참고하면 본 문서의 내용을 이해하는 데 많은 도움이 될 것이다.
 
 ## 2. 개요
 현재 자바스크립트 (JavaScript)는 전 세계 대부분의 웹을 구성하고 있는 주요한 프로그래밍 언어이다.
